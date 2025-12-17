@@ -10,9 +10,9 @@ from dotenv import load_dotenv
 env_path = Path(__file__).parent.parent.parent.parent / "src" / ".env"
 load_dotenv(env_path)
 
-QDRANT_URL = os.getenv("QDRANT_URL")
-QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+QDRANT_URL = os.getenv("https://9a405c79-9bff-4097-ae84-f414b82e61e1.europe-west3-0.gcp.cloud.qdrant.io")
+QDRANT_API_KEY = os.getenv("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.c2ujZ3YU30FQS_g_lS25IyiombDX9os-0oRrE83Q_Po")
+GEMINI_API_KEY = os.getenv("AIzaSyBg1n-Jo_71P8EIIV69Ci7cpUXDcADC4Vc")
 COLLECTION_NAME = "physical_ai_book"
 
 

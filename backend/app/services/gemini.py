@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 env_path = Path(__file__).parent.parent.parent.parent / "src" / ".env"
 load_dotenv(env_path)
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+GEMINI_API_KEY = os.getenv("AIzaSyBg1n-Jo_71P8EIIV69Ci7cpUXDcADC4Vc")
 GEMINI_MODEL = "gemini-2.5-flash"  # Available stable model (verified from API)
 
 
